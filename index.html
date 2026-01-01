@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Download Instagram photos and videos in HD quality quickly and easily. Simple, clean, and mobile-friendly Instagram Post Downloader." />
+  <title>Instagram Post Downloader – Download Photos & Videos</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="container">
+      <header class="header">
+        <h1>Instagram Post Downloader</h1>
+        <p class="subtitle">Download Instagram photos and videos in HD quality</p>
+      </header>
+
+      <section class="form-section">
+        <form id="downloadForm" action="#" method="post">
+          <label for="instaUrl" class="label">Instagram Post URL</label>
+          <input
+            type="url"
+            id="instaUrl"
+            name="instaUrl"
+            class="input"
+            placeholder="https://www.instagram.com/p/XXXXXXXX/"
+            required
+          />
+
+          <button type="submit" class="btn">Download</button>
+        </form>
+
+        <p class="note">This tool is for personal use only</p>
+      </section>
+
+      <section id="result" class="result hidden">
+        <div class="preview">
+          <!-- Image or video preview will be injected here by script.js -->
+        </div>
+        <a href="#" class="btn download-btn" role="button">Download File</a>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Insta Downloader. Not affiliated with Instagram.</p>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

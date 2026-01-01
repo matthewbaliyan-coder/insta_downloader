@@ -1,0 +1,190 @@
+/* =========================
+   Global Reset & Base Styles
+   ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e8ecf3);
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   Layout
+   ========================= */
+.page {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Header
+   ========================= */
+.header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+/* =========================
+   Form Section
+   ========================= */
+.form-section {
+  margin-top: 1.2rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #374151;
+}
+
+.input {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* =========================
+   Buttons
+   ========================= */
+.btn {
+  width: 100%;
+  margin-top: 0.9rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: none;
+  background: #6366f1;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn:hover {
+  background: #4f46e5;
+}
+
+.btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 6px 14px rgba(99, 102, 241, 0.3) inset;
+}
+
+.btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* =========================
+   Note / Disclaimer
+   ========================= */
+.note {
+  margin-top: 0.7rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* =========================
+   Result Section
+   ========================= */
+.result {
+  margin-top: 1.6rem;
+  text-align: center;
+}
+
+.result.hidden {
+  display: none;
+}
+
+.preview {
+  margin-bottom: 0.9rem;
+}
+
+.preview img,
+.preview video {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Download button inside result */
+.download-btn {
+  display: inline-block;
+  width: auto;
+  padding: 0.65rem 1.4rem;
+  text-decoration: none;
+}
+
+/* =========================
+   Footer
+   ========================= */
+.footer {
+  text-align: center;
+  padding: 0.9rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* =========================
+   Responsive Adjustments
+   ========================= */
+@media (min-width: 768px) {
+  .container {
+    padding: 2.2rem 2rem;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+}
